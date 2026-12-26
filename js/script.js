@@ -6,7 +6,6 @@ const cardData = [
 { title: "Gorilla Ladder", description: "14-ft Reach Aluminum 2-in-1 Extension Multi-Position Ladder with Project Bucket", url: "https://www.homedepot.com/p/Gorilla-Ladders-14-ft-Reach-Aluminum-2-in-1-Extension-Multi-Position-Ladder-with-Project-Bucket-300-lbs-Capacity-Type-1A-Duty-Rating-GL2A-11/325683432" },
 { title: "Milwaukee Table Saw", description: "M18 FUEL ONE-KEY 18-Volt Lithium-Ion Brushless Cordless 8-1/4 in. Table Saw (Tool-Only)", url: "https://www.homedepot.com/p/Milwaukee-M18-FUEL-ONE-KEY-18-Volt-Lithium-Ion-Brushless-Cordless-8-1-4-in-Table-Saw-Tool-Only-2736-20/307744663" },
 { title: "Right Angle Bit", description: "SHOCKWAVE Impact Duty Right Angle Drill Adapter", url: "https://www.homedepot.com/p/Milwaukee-SHOCKWAVE-Impact-Duty-Right-Angle-Drill-Adapter-48-32-2390/309634715" },
-{ title: "Heater", description: "A 60,000 BTU forced-air propane heater for warming the garage during cold-weather projects.", url: "https://www.homedepot.com/pep/Mr-Heater-Contractor-Series-60-000-BTU-Forced-Air-Propane-Torpedo-Space-Heater-with-10-ft-Hose-and-Regulator-MHC60FAV/316812709?g_store=2103&source=shoppingads&locale=en-US&fp=ggl&pla&mtc=SHOPPING-BF-CDP-GGL-D27E-027_023_PORT_HEATING-NA-NA-NA-PMAX-NA-NA-NA-NA-NBR-NA-NA-NEW-NA&cm_mmc=SHOPPING-BF-CDP-GGL-D27E-027_023_PORT_HEATING-NA-NA-NA-PMAX-NA-NA-NA-NA-NBR-NA-NA-NEW-NA-20425430792--&gclsrc=aw.ds&gad_source=1&gad_campaignid=20425433267&gbraid=0AAAAADq61Ud0O6vqlZ-hKXSfmhPWMadU9&gclid=Cj0KCQjwteTUBhD4ARIsAEYjs3o5WyjqhT2wVYaX1rhGiS-PitFF_fdtPqFBhKTPiFp05hZZsO6xCb0aAv7EEALw_wcB" },
 { title: "Fan", description: "A cordless 18-inch variable-speed fan for circulating air in the garage or workshop.", url: "https://www.homedepot.com/p/Milwaukee-M18-Brushless-Cordless-Hybrid-18-in-Variable-Speed-Fan-Tool-Only-0821-20/327694903" },
 { title: "Steps", description: "concrete", url: "https://www.homedepot.com/p/Quikrete-80-lb-Concrete-Mix-110180/100318511" },
 { title: "Epoxy", description: "Epoxy coating for sealing and protecting garage surfaces.", url: "https://www.homedepot.com/p/Milwaukee-Epoxy-Coating-Kit-1-lb-2736-20/327694903" },
@@ -29,7 +28,7 @@ const cardData = [
 ///////////////////////////////////////
 // Bedrooms Room
 ///////////////////////////////////////
-{ title: "Fans", description: "4", url: "https://www.homedepot.com/p/TOZING-54-in-Modern-Indoor-Black-and-Wood-Low-Profile-Flush-Mount-Ceiling-Fan-Light-with-Bright-White-Integrated-LED-4-Blades-CFL-RF-YX002/327604528" },
+{ title: "Fans", description: "2", url: "https://www.homedepot.com/p/TOZING-54-in-Modern-Indoor-Black-and-Wood-Low-Profile-Flush-Mount-Ceiling-Fan-Light-with-Bright-White-Integrated-LED-4-Blades-CFL-RF-YX002/327604528" },
 { title: "Interior Door", description: "81 x (18 or 28 or 24 or 24 or 24)", url: "https://www.homedepot.com/p/JELD-WEN-24-in-x-80-in-Craftsman-Primed-Smooth-Solid-Core-Molded-Composite-MDF-Interior-Door-Slab-THDJW137100008/203618129" },
 { title: "Door Hinges", description: "18 Pack", url: "https://www.homedepot.com/p/Everbilt-18-Pack-3-1-2-in-x-5-8-in-Radius-Matte-Black-Butt-Door-Hinge-44126/336670928" },
 
@@ -55,8 +54,6 @@ const cardData = [
 ///////////////////////////////////////
 // Office
 ///////////////////////////////////////
-{ title: "Shoe Rack", description: "A sturdy shoe rack for organizing your footwear in the office.", url: "https://www.homedepot.com/p/ClosetMaid-ShelfTrack-11-25-in-D-x-36-in-W-x-4-in-H-5-Pair-Ventilated-Wire-Shoe-Shelf-Steel-Closet-System-2846/100656012" },
-{ title: "Treadmill", description: "A high-quality treadmill for your home fitness needs.", url: "https://www.scheels.com/p/04361965835?queryID=6dc3f4b8f5fafdd7" },
 { title: "Frames", description: "7", url: "http://hobbylobby.com/home-decor-frames/frames-framing-supplies/wall-frames/black---wood-wall-frame---12-x-16/p/81131471" },
 { title: "Slat Wall Panels", description: "8 - 8x2", url: "https://www.homedepot.com/pep/Art3dwallpanels-Walnut-0-83-in-x-2-ft-x-4-ft-Slat-MDF-Acoustic-Decorative-Wall-Paneling-3D-Sound-Absorbing-Panel-31sq-ft-Case-A31hd115/327341894?source=shoppingads&locale=en-US&fp=ggl&pla=&mtc=SHOPPING-BF-HDH-GGL-D59H-059_035_WALL_DECOR-NA-Multi-NA-PMAX-NA-RDC-NA-NA-NBR-NA-NA-NA-All_In_Subclass_PMAX&cm_mmc=SHOPPING-BF-HDH-GGL-D59H-059_035_WALL_DECOR-NA-Multi-NA-PMAX-NA-RDC-NA-NA-NBR-NA-NA-NA-All_In_Subclass_PMAX-21273643652--&gclsrc=aw.ds&gad_source=4&gad_campaignid=21277626853&gbraid=0AAAAADq61Uedmj3Imlz06GqxYp6OW4_-b&gclid=Cj0KCQjwteTUBhD4ARIsAEYjs3p_g0AA3ut9a0Z2OgtlpsgUfmD4mReaoKIHkDIGVIQ1T4hRe-QIiP0aAq2bEALw_wcB" },
 
@@ -68,7 +65,6 @@ const cardData = [
 ///////////////////////////////////////
 // Technology
 ///////////////////////////////////////
-{ title: "Smart Shades Link", description: "Control your motorized shades with one Smart Link per room, ensuring reliable performance throughout your home.", url: "https://www.smartwingshome.com/products/smart-link" },      
 { title: "Computer Monitor", description: "Computer monitor.", url: "http://bestbuy.com/product/samsung-32-odyssey-g51f-qhd-180hz-1ms-amd-freesync-gaming-monitor-with-hdr10-displayport-hdmi-black/JJGRF33JCX/sku/6618904" },
 // { title: "Apple TV", description: "", url: "" }, - wait
 { title: "Dyson Air Purifier", description: "", url: "https://www.amazon.com/Dyson-PC1-Purifier-Cool/dp/B0F3FZZ5QZ/ref=mp_s_a_1_2?crid=1MU278SZF66FT&dib=eyJ2IjoiMSJ9.WfG230kHMiucq7SAVYSqqc7gS8tJLI0CU6garAImfsKEiCjmluKehN8fDpUKtAH6qPoHBNdUgqHnFPubFZVyi1xhHGYxflUrPFL0ze986jdx_5_iD5cV-UILrdV87c9e2ivhUNviRF4f5rG_UFS7Y1DD0HYYZEyM27sEfkbi9TcZNMCK691646hDVusETO_6FYzSjDXBPwJRQVFcohlR0g.zVWxCOSLSowb156hpUk-O1wlZW7ukK3hl4PprvlZ-bc&dib_tag=se&keywords=dyson%2Bair%2Bpurifier%2Bcool%2Bpc&qid=1788615776&sprefix=dyson%2Bair%2Bpurifier%2Bcool%2Bpc%2Caps%2C189&sr=8-2&th=1" }
