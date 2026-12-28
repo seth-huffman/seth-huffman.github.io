@@ -48,7 +48,6 @@ const cardData = [
 ///////////////////////////////////////
 { title: "Mantle", description: "One from dads shop", url: "" },
 { title: "Stone", description: "Random ledger stone panels for creating a warm natural accent around the entryway mantle.", url: "https://www.flooranddecor.com/travertine-and-limestone/alamo-sandstone-random-ledger-panel-100899772.html" },
-{ title: "Smart Shades", description: "MT: Inside, Fabric: White, MT: Zigbee Motor, Valance: Standard, BB: Standard, SP: None, RC: None, RT: Reverse, MS: Right", url: "https://www.smartwingshome.com/products/smartwings-motorized-light-filtering-roller-shades-70-blackout-linen?variant=40737905279173" },
 // { title: "Painting", description: "", url: "" },
 
 ///////////////////////////////////////
