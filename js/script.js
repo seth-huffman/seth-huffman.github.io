@@ -5,7 +5,6 @@ const cardData = [
 { title: "Storage Cabinet", description: "VEVOR Metal Storage Cabinet, 120lbs Load Capacity per Shelf", url: "https://www.amazon.com/VEVOR-Cabinet-Metal-Storage-Mounted/dp/B0BWR5SJHV" },
 { title: "Gorilla Ladder", description: "14-ft Reach Aluminum 2-in-1 Extension Multi-Position Ladder with Project Bucket", url: "https://www.homedepot.com/p/Gorilla-Ladders-14-ft-Reach-Aluminum-2-in-1-Extension-Multi-Position-Ladder-with-Project-Bucket-300-lbs-Capacity-Type-1A-Duty-Rating-GL2A-11/325683432" },
 { title: "Milwaukee Table Saw", description: "M18 FUEL ONE-KEY 18-Volt Lithium-Ion Brushless Cordless 8-1/4 in. Table Saw (Tool-Only)", url: "https://www.homedepot.com/p/Milwaukee-M18-FUEL-ONE-KEY-18-Volt-Lithium-Ion-Brushless-Cordless-8-1-4-in-Table-Saw-Tool-Only-2736-20/307744663" },
-{ title: "Right Angle Bit", description: "SHOCKWAVE Impact Duty Right Angle Drill Adapter", url: "https://www.homedepot.com/p/Milwaukee-SHOCKWAVE-Impact-Duty-Right-Angle-Drill-Adapter-48-32-2390/309634715" },
 { title: "Fan", description: "A cordless 18-inch variable-speed fan for circulating air in the garage or workshop.", url: "https://www.homedepot.com/p/Milwaukee-M18-Brushless-Cordless-Hybrid-18-in-Variable-Speed-Fan-Tool-Only-0821-20/327694903" },
 { title: "Steps", description: "concrete", url: "https://www.homedepot.com/p/Quikrete-80-lb-Concrete-Mix-110180/100318511" },
 { title: "Epoxy", description: "Epoxy coating for sealing and protecting garage surfaces.", url: "https://www.homedepot.com/p/Milwaukee-Epoxy-Coating-Kit-1-lb-2736-20/327694903" },
@@ -28,7 +27,6 @@ const cardData = [
 ///////////////////////////////////////
 // Bedrooms Room
 ///////////////////////////////////////
-{ title: "Fans", description: "2", url: "https://www.homedepot.com/p/TOZING-54-in-Modern-Indoor-Black-and-Wood-Low-Profile-Flush-Mount-Ceiling-Fan-Light-with-Bright-White-Integrated-LED-4-Blades-CFL-RF-YX002/327604528" },
 { title: "Interior Door", description: "81 x (18 or 28 or 24 or 24 or 24)", url: "https://www.homedepot.com/p/JELD-WEN-24-in-x-80-in-Craftsman-Primed-Smooth-Solid-Core-Molded-Composite-MDF-Interior-Door-Slab-THDJW137100008/203618129" },
 { title: "Door Hinges", description: "18 Pack", url: "https://www.homedepot.com/p/Everbilt-18-Pack-3-1-2-in-x-5-8-in-Radius-Matte-Black-Butt-Door-Hinge-44126/336670928" },
 
